@@ -15,7 +15,7 @@
 ### Reviews
 * Users are able to leave reviews on other spots. User is unable to review their own spot to prevent Rating Manipulation.
 * User cannot remove other's reviews on their own spot to prevent Rating Manipulation
-** CRUD Features **
+****CRUD Features
 * Create a Review for a spot they don't own
 * Read Reviews of a spot
 * Delete their own Review
