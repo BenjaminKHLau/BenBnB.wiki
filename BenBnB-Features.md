@@ -6,7 +6,7 @@
 
 ### Spots
 * Users will be able to Host a Spot, Remove, Update, and Delete their own spot.
-** CRUD Features **
+#### CRUD Features
 * Create a Spot
 * See All Spots (Home Page)
 * Update their own spot
